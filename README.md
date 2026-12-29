@@ -8,29 +8,42 @@ Devre; giriş DC kaynağı, anahtarlama elemanı (IGBT), diyot, enerji depolama 
 
 Devre Parametreleri
 E=12;
+
 D=0.25;
+
 Iyuk=1.25;
+
 L1=180e-6;
+
 L2=150e-6;
+
 C1=200e-6;
+
 C2=220e-6;
+
 f=25e3;
+
 Vyuk=E*D/(1-D);
+
 R=Vyuk/Iyuk;
 
 Giriş Akımı Ortalama Değeri: 0.418A
-Giriş Bobini ($L_1$) Akım Dalgalanması ($\Delta I_{L1}$):$0.6446\text{ A}$ (Max: $0.7345\text{ A}$ | Min: $0.0898\text{ A}$)
-Çıkış Bobini ($L_2$) Akım Dalgalanması ($\Delta I_{L2}$):$0.7738\text{ A}$ (Max: $1.63\text{ A}$ | Min: $0.856\text{ A}$)
+
+Giriş Bobini ($L_1$) Akım Dalgalanması ($\Delta I_{L1}$):0.6446 A (Max: 0.7345 A | Min: 0.0898 A)
+
+Çıkış Bobini ($L_2$) Akım Dalgalanması ($\Delta I_{L2}$):0.7738 A (Max: 1.63 A   | Min: 0.856 A)
 
 <img width="1283" height="541" alt="Ekran görüntüsü 2026-12-29 092521" src="https://github.com/user-attachments/assets/d5b4fa59-7dcb-43cc-b9b7-d8ce2d7de038" />
 
-Anahtar (IGBT) Maksimum Akımı: $2.364\text{ A}$
-Aktarım Kondansatörü ($C_1$) Gerilim Dalgalanması ($\Delta V_{C1}$):$0.061\text{ V}$ (Max: $16.02\text{ V}$ | Min: $15.96\text{ V}$)
+Anahtar (IGBT) Maksimum Akımı: 2.364 A
+
+Aktarım Kondansatörü ($C_1$) Gerilim Dalgalanması ($\Delta V_{C1}$):0.061 V (Max: 16.02 V | Min: 15.96 V)
 
 <img width="1360" height="517" alt="Ekran görüntüsü 2026-12-29 092511" src="https://github.com/user-attachments/assets/5c506377-5af2-4f4c-a4aa-c53536cd9401" />
 
 Yük Gerilimi Ortalama Değeri: 3.999V
-Çıkış Kondansatörü ($C_2$) Gerilim Dalgalanması ($\Delta V_{C2}$):$0.018\text{ V}$ (Max: $4.006\text{ V}$ | Min: $3.988\text{ V}$)
+
+Çıkış Kondansatörü ($C_2$) Gerilim Dalgalanması ($\Delta V_{C2}$): 0.018 V (Max: 4.006 V | Min: 3.988 V)
 
 <img width="1387" height="621" alt="Ekran görüntüsü 2026-12-29 092530" src="https://github.com/user-attachments/assets/400327c8-f87c-485d-82ab-58187229d8c5" />
 
