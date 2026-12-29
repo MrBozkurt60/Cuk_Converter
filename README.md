@@ -7,6 +7,7 @@ Bu projede, MATLAB/Simulink ortamında bir Cuk dönüştürücü (Cuk Converter)
 Devre; giriş DC kaynağı, anahtarlama elemanı (IGBT), diyot, enerji depolama elemanları (iki adet bobin: $L_1$, $L_2$ ve iki adet kondansatör: $C_1$, $C_2$) ve rezistif bir yükten oluşmaktadır. Cuk dönüştürücünün doğası gereği hem giriş hem de çıkış akımları sürekli (continuous) formdadır.
 
 Devre Parametreleri
+
 E=12;
 
 D=0.25;
