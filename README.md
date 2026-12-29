@@ -65,7 +65,7 @@ L2 bobininin sınırda çalıştığı gözlemlendi:
 
 <img width="1917" height="897" alt="image" src="https://github.com/user-attachments/assets/44152f85-b619-41cd-8b45-1a6fe81be180" />
 
-Cuk dönüştürücünün çıkış gerilimini değişken referans durumlarında istenen seviyede sabit tutmak ve dinamik referans sinyallerini takip ettirmek amacıyla kapalı çevrim bir geri besleme (feedback) kontrol sistemi tasarladım. MATLAB/Simulink ortamında ayrık zamanlı (discrete-time) kontrolcü kullanılarak sistemin dinamik yanıtını (transient response) analiz ettim.
+Cuk dönüştürücünün çıkış gerilimini değişken referans durumlarında istenen seviyede sabit tutmak ve dinamik referans sinyallerini takip ettirmek amacıyla kapalı çevrim bir geri besleme (feedback) kontrol sistemi tasarladım. Ayrık zamanlı (discrete-time) kontrolcü kullanılarak sistemin dinamik yanıtını (transient response) analiz ettim.
 
 <img width="1790" height="450" alt="image" src="https://github.com/user-attachments/assets/01bb2666-5b61-43a3-b65e-5185b5a72619" />
 
